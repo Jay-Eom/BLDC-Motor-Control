@@ -31,5 +31,26 @@ To understand how a robot actuator works by building each layer myself.
 | 4 | Closed-loop position control with magnetic encoder | Sensing + Control | ⬜ Planned |
 | 5 | CAN / ROS 2 integration | Communication | ⬜ Planned |
 
-## Photos
-![STM32 board](Media/STM32.png)
+## Experiments
+
+| No. | Experiment | Key point | Status |
+|---|---|---|---|
+| 01 | [GPIO: HAL vs register](docs/01-gpio-hal-vs-register/) | HAL functions reduce to register writes | 🔄 In progress |
+| 02 | [TIM1 PWM generation](docs/02-tim1-pwm-generation/) | PWM frequency and duty from clock settings | ⬜ Planned |
+| 03 | [Complementary PWM with deadtime](docs/03-complementary-pwm-deadtime/) | Preventing shoot-through in a half-bridge | ⬜ Planned |
+| 04 | [Six-step commutation](docs/04-six-step-commutation/) | Switching sequence that spins the motor | ⬜ Planned |
+
+## Repository structure
+
+​```
+stm32g4-bldc-control/
+├── docs/              # Experiment reports (one folder per experiment)
+│   ├── 01-gpio-hal-vs-register/
+│   ├── 02-tim1-pwm-generation/
+│   ├── 03-complementary-pwm-deadtime/
+│   └── 04-six-step-commutation/
+├── firmware/          # STM32CubeIDE projects, same numbering as docs/
+├── captures/          # Logic analyzer screenshots and data
+├── hardware/          # Circuit analysis: gate driver, MOSFET, bootstrap, current sensing
+└── troubleshooting/   # Issues found and how they were diagnosed
+​```
