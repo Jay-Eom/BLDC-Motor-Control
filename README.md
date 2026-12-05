@@ -42,7 +42,7 @@ To understand how a robot actuator works by building each layer myself.
 
 ## Repository structure
 ```
-stm32g4-bldc-control/
+BLDC-Motor-Control/
 ├── docs/              # Experiment reports (one folder per experiment)
 │   ├── 01-gpio-hal-vs-register/
 │   ├── 02-tim1-pwm-generation/
