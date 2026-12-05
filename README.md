@@ -41,8 +41,7 @@ To understand how a robot actuator works by building each layer myself.
 | 04 | [Six-step commutation](docs/04-six-step-commutation/) | Switching sequence that spins the motor | ⬜ Planned |
 
 ## Repository structure
-
-​```
+```
 stm32g4-bldc-control/
 ├── docs/              # Experiment reports (one folder per experiment)
 │   ├── 01-gpio-hal-vs-register/
@@ -53,4 +52,4 @@ stm32g4-bldc-control/
 ├── captures/          # Logic analyzer screenshots and data
 ├── hardware/          # Circuit analysis: gate driver, MOSFET, bootstrap, current sensing
 └── troubleshooting/   # Issues found and how they were diagnosed
-​```
+```
