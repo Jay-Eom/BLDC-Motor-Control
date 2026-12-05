@@ -53,3 +53,13 @@ stm32g4-bldc-control/
 ├── hardware/          # Circuit analysis: gate driver, MOSFET, bootstrap, current sensing
 └── troubleshooting/   # Issues found and how they were diagnosed
 ```
+
+## Tools
+
+| Tool | Purpose |
+|---|---|
+| STM32CubeMX | Pin and clock configuration, code generation |
+| STM32CubeIDE | Editing, building, and debugging firmware |
+| Motor Control Workbench (X-CUBE-MCSDK) | Reference project for board pin mapping |
+| STM32CubeProgrammer | Flashing and option byte configuration |
+| PulseView | Logic analyzer capture and measurement |
